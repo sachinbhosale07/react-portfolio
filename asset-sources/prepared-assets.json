@@ -1,0 +1,2066 @@
+{
+  "generatedAt": "2026-12-01T07:02:20.259Z",
+  "alphaThreshold": 24,
+  "master": {
+    "source": "asset-sources/masters/portrait/rest.png",
+    "width": 1199,
+    "height": 1312,
+    "bbox": {
+      "left": 191,
+      "top": 57,
+      "width": 817,
+      "height": 1202
+    }
+  },
+  "canvas": {
+    "width": 640,
+    "height": 700
+  },
+  "targetBbox": {
+    "left": 102,
+    "top": 30,
+    "width": 436,
+    "height": 641
+  },
+  "method": "Normalize visible whole-portrait alpha bbox to master proportional bbox on one production canvas; originals untouched.",
+  "assets": [
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/angry.png",
+      "output": "public/portrait/angry.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1573478,
+        "bbox": {
+          "left": 190,
+          "top": 56,
+          "width": 826,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56682,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5278,
+        "y": 0.5271
+      },
+      "aspectChange": 1.0013,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/blonde.png",
+      "output": "public/portrait/blonde.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1552347,
+        "bbox": {
+          "left": 191,
+          "top": 55,
+          "width": 828,
+          "height": 1218
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57950,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5266,
+        "y": 0.5263
+      },
+      "aspectChange": 1.0006,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/blue.png",
+      "output": "public/portrait/blue.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1463280,
+        "bbox": {
+          "left": 190,
+          "top": 55,
+          "width": 818,
+          "height": 1205
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 55604,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.533,
+        "y": 0.532
+      },
+      "aspectChange": 1.002,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/closed.png",
+      "output": "public/portrait/closed.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1804705,
+        "bbox": {
+          "left": 107,
+          "top": 60,
+          "width": 887,
+          "height": 1306
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58596,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.4915,
+        "y": 0.4908
+      },
+      "aspectChange": 1.0015,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/cross.png",
+      "output": "public/portrait/cross.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1577857,
+        "bbox": {
+          "left": 190,
+          "top": 54,
+          "width": 830,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 54710,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5254
+      },
+      "aspectChange": 0.9998,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/cry.png",
+      "output": "public/portrait/cry.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1651681,
+        "bbox": {
+          "left": 191,
+          "top": 54,
+          "width": 832,
+          "height": 1221
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59800,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.524,
+        "y": 0.525
+      },
+      "aspectChange": 0.9982,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/deadpan.png",
+      "output": "public/portrait/deadpan.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1593266,
+        "bbox": {
+          "left": 190,
+          "top": 56,
+          "width": 831,
+          "height": 1215
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56330,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.5276
+      },
+      "aspectChange": 0.9945,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/dizzy.png",
+      "output": "public/portrait/dizzy.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1609391,
+        "bbox": {
+          "left": 191,
+          "top": 55,
+          "width": 830,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57646,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9973,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/down.png",
+      "output": "public/portrait/down.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1543294,
+        "bbox": {
+          "left": 192,
+          "top": 57,
+          "width": 816,
+          "height": 1207
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58342,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5343,
+        "y": 0.5311
+      },
+      "aspectChange": 1.0061,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/downleft.png",
+      "output": "public/portrait/downleft.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1784084,
+        "bbox": {
+          "left": 104,
+          "top": 64,
+          "width": 887,
+          "height": 1309
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57030,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.4915,
+        "y": 0.4897
+      },
+      "aspectChange": 1.0038,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/downright.png",
+      "output": "public/portrait/downright.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1618507,
+        "bbox": {
+          "left": 192,
+          "top": 55,
+          "width": 830,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59108,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5254
+      },
+      "aspectChange": 0.9998,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/ene.png",
+      "output": "public/portrait/ene.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1557005,
+        "bbox": {
+          "left": 193,
+          "top": 57,
+          "width": 828,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56814,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5266,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9997,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/ese.png",
+      "output": "public/portrait/ese.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1568816,
+        "bbox": {
+          "left": 192,
+          "top": 54,
+          "width": 829,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57068,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5259,
+        "y": 0.5254
+      },
+      "aspectChange": 1.001,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/fish.png",
+      "output": "public/portrait/fish.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1603806,
+        "bbox": {
+          "left": 189,
+          "top": 58,
+          "width": 826,
+          "height": 1210
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59466,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5278,
+        "y": 0.5298
+      },
+      "aspectChange": 0.9964,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/grin.png",
+      "output": "public/portrait/grin.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1614893,
+        "bbox": {
+          "left": 190,
+          "top": 57,
+          "width": 825,
+          "height": 1214
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 61110,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5285,
+        "y": 0.528
+      },
+      "aspectChange": 1.0009,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/gum1.png",
+      "output": "public/portrait/gum1.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1614211,
+        "bbox": {
+          "left": 186,
+          "top": 58,
+          "width": 830,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58386,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5271
+      },
+      "aspectChange": 0.9965,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/gum2.png",
+      "output": "public/portrait/gum2.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1587989,
+        "bbox": {
+          "left": 192,
+          "top": 57,
+          "width": 830,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56336,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9973,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/gum3.png",
+      "output": "public/portrait/gum3.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1562661,
+        "bbox": {
+          "left": 191,
+          "top": 57,
+          "width": 830,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 55864,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5271
+      },
+      "aspectChange": 0.9965,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/gumpop.png",
+      "output": "public/portrait/gumpop.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1633278,
+        "bbox": {
+          "left": 190,
+          "top": 56,
+          "width": 831,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59250,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.5271
+      },
+      "aspectChange": 0.9953,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/half.png",
+      "output": "public/portrait/half.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1972261,
+        "bbox": {
+          "left": 92,
+          "top": 61,
+          "width": 927,
+          "height": 1351
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58222,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.4703,
+        "y": 0.4745
+      },
+      "aspectChange": 0.9913,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/hearts.png",
+      "output": "public/portrait/hearts.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1596290,
+        "bbox": {
+          "left": 189,
+          "top": 54,
+          "width": 829,
+          "height": 1219
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58724,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5259,
+        "y": 0.5258
+      },
+      "aspectChange": 1.0002,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/kiss.png",
+      "output": "public/portrait/kiss.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1608864,
+        "bbox": {
+          "left": 190,
+          "top": 56,
+          "width": 833,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57814,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5234,
+        "y": 0.5271
+      },
+      "aspectChange": 0.9929,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/laugh.png",
+      "output": "public/portrait/laugh.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1669407,
+        "bbox": {
+          "left": 192,
+          "top": 53,
+          "width": 829,
+          "height": 1223
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 61470,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5259,
+        "y": 0.5241
+      },
+      "aspectChange": 1.0035,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/left.png",
+      "output": "public/portrait/left.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1869766,
+        "bbox": {
+          "left": 105,
+          "top": 60,
+          "width": 899,
+          "height": 1328
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59662,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.485,
+        "y": 0.4827
+      },
+      "aspectChange": 1.0048,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/nne.png",
+      "output": "public/portrait/nne.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1603094,
+        "bbox": {
+          "left": 190,
+          "top": 54,
+          "width": 824,
+          "height": 1211
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 61074,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5291,
+        "y": 0.5293
+      },
+      "aspectChange": 0.9996,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/nnw.png",
+      "output": "public/portrait/nnw.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1567683,
+        "bbox": {
+          "left": 190,
+          "top": 55,
+          "width": 821,
+          "height": 1211
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58118,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5311,
+        "y": 0.5293
+      },
+      "aspectChange": 1.0033,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/ouch.png",
+      "output": "public/portrait/ouch.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1640364,
+        "bbox": {
+          "left": 192,
+          "top": 55,
+          "width": 831,
+          "height": 1221
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59280,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.525
+      },
+      "aspectChange": 0.9994,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/pink.png",
+      "output": "public/portrait/pink.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1530684,
+        "bbox": {
+          "left": 191,
+          "top": 57,
+          "width": 833,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56058,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5234,
+        "y": 0.5271
+      },
+      "aspectChange": 0.9929,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/puff.png",
+      "output": "public/portrait/puff.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1592840,
+        "bbox": {
+          "left": 192,
+          "top": 56,
+          "width": 829,
+          "height": 1212
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58226,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5259,
+        "y": 0.5289
+      },
+      "aspectChange": 0.9944,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/raised.png",
+      "output": "public/portrait/raised.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1610414,
+        "bbox": {
+          "left": 190,
+          "top": 54,
+          "width": 831,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57024,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9961,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/rest.png",
+      "output": "public/portrait/rest.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1667272,
+        "bbox": {
+          "left": 191,
+          "top": 57,
+          "width": 817,
+          "height": 1202
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 66646,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5337,
+        "y": 0.5333
+      },
+      "aspectChange": 1.0007,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/right.png",
+      "output": "public/portrait/right.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1815551,
+        "bbox": {
+          "left": 109,
+          "top": 63,
+          "width": 888,
+          "height": 1300
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 60504,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.491,
+        "y": 0.4931
+      },
+      "aspectChange": 0.9958,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/scared.png",
+      "output": "public/portrait/scared.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1656560,
+        "bbox": {
+          "left": 189,
+          "top": 57,
+          "width": 827,
+          "height": 1215
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 61772,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5272,
+        "y": 0.5276
+      },
+      "aspectChange": 0.9993,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/scrunch.png",
+      "output": "public/portrait/scrunch.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1636098,
+        "bbox": {
+          "left": 192,
+          "top": 56,
+          "width": 831,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59130,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.5271
+      },
+      "aspectChange": 0.9953,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/shock.png",
+      "output": "public/portrait/shock.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1689887,
+        "bbox": {
+          "left": 194,
+          "top": 57,
+          "width": 828,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 62274,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5266,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9997,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/shy.png",
+      "output": "public/portrait/shy.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1612748,
+        "bbox": {
+          "left": 193,
+          "top": 53,
+          "width": 831,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59336,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9961,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/sick.png",
+      "output": "public/portrait/sick.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1595263,
+        "bbox": {
+          "left": 193,
+          "top": 56,
+          "width": 828,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58408,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5266,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9997,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/smug.png",
+      "output": "public/portrait/smug.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1628442,
+        "bbox": {
+          "left": 192,
+          "top": 57,
+          "width": 827,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57212,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5272,
+        "y": 0.5271
+      },
+      "aspectChange": 1.0001,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/sneeze1.png",
+      "output": "public/portrait/sneeze1.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1657464,
+        "bbox": {
+          "left": 191,
+          "top": 57,
+          "width": 817,
+          "height": 1212
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 62226,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5337,
+        "y": 0.5289
+      },
+      "aspectChange": 1.009,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/sneeze2.png",
+      "output": "public/portrait/sneeze2.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1592764,
+        "bbox": {
+          "left": 189,
+          "top": 53,
+          "width": 824,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58392,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5291,
+        "y": 0.5254
+      },
+      "aspectChange": 1.0071,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/snore.png",
+      "output": "public/portrait/snore.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1630290,
+        "bbox": {
+          "left": 191,
+          "top": 56,
+          "width": 832,
+          "height": 1221
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57140,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.524,
+        "y": 0.525
+      },
+      "aspectChange": 0.9982,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/sse.png",
+      "output": "public/portrait/sse.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1587057,
+        "bbox": {
+          "left": 191,
+          "top": 55,
+          "width": 833,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56908,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5234,
+        "y": 0.5254
+      },
+      "aspectChange": 0.9962,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/ssw.png",
+      "output": "public/portrait/ssw.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1559485,
+        "bbox": {
+          "left": 191,
+          "top": 57,
+          "width": 829,
+          "height": 1215
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 55890,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5259,
+        "y": 0.5276
+      },
+      "aspectChange": 0.9969,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/stars.png",
+      "output": "public/portrait/stars.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1998821,
+        "bbox": {
+          "left": 96,
+          "top": 59,
+          "width": 915,
+          "height": 1337
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 60930,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.4765,
+        "y": 0.4794
+      },
+      "aspectChange": 0.9939,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/tongue.png",
+      "output": "public/portrait/tongue.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1569017,
+        "bbox": {
+          "left": 191,
+          "top": 57,
+          "width": 833,
+          "height": 1219
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 55502,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5234,
+        "y": 0.5258
+      },
+      "aspectChange": 0.9954,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/up.png",
+      "output": "public/portrait/up.webp",
+      "input": {
+        "width": 1108,
+        "height": 1420,
+        "bytes": 1881790,
+        "bbox": {
+          "left": 110,
+          "top": 63,
+          "width": 892,
+          "height": 1317
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57768,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.4888,
+        "y": 0.4867
+      },
+      "aspectChange": 1.0043,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/upleft.png",
+      "output": "public/portrait/upleft.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1623315,
+        "bbox": {
+          "left": 192,
+          "top": 54,
+          "width": 834,
+          "height": 1223
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57360,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5228,
+        "y": 0.5241
+      },
+      "aspectChange": 0.9974,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/upright.png",
+      "output": "public/portrait/upright.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1580872,
+        "bbox": {
+          "left": 193,
+          "top": 56,
+          "width": 831,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56102,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5247,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9961,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/whistle1.png",
+      "output": "public/portrait/whistle1.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1601458,
+        "bbox": {
+          "left": 190,
+          "top": 56,
+          "width": 826,
+          "height": 1216
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57690,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5278,
+        "y": 0.5271
+      },
+      "aspectChange": 1.0013,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/whistle2.png",
+      "output": "public/portrait/whistle2.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1632003,
+        "bbox": {
+          "left": 190,
+          "top": 55,
+          "width": 832,
+          "height": 1221
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59344,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.524,
+        "y": 0.525
+      },
+      "aspectChange": 0.9982,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/wind.png",
+      "output": "public/portrait/wind.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1651437,
+        "bbox": {
+          "left": 192,
+          "top": 25,
+          "width": 828,
+          "height": 1247
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 59976,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5266,
+        "y": 0.514
+      },
+      "aspectChange": 1.0244,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/winkl.png",
+      "output": "public/portrait/winkl.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1566770,
+        "bbox": {
+          "left": 190,
+          "top": 53,
+          "width": 822,
+          "height": 1208
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58944,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5304,
+        "y": 0.5306
+      },
+      "aspectChange": 0.9996,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/winkr.png",
+      "output": "public/portrait/winkr.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1585159,
+        "bbox": {
+          "left": 193,
+          "top": 56,
+          "width": 830,
+          "height": 1217
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56734,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5253,
+        "y": 0.5267
+      },
+      "aspectChange": 0.9973,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/wnw.png",
+      "output": "public/portrait/wnw.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1642069,
+        "bbox": {
+          "left": 191,
+          "top": 56,
+          "width": 829,
+          "height": 1219
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 61342,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5259,
+        "y": 0.5258
+      },
+      "aspectChange": 1.0002,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/wsw.png",
+      "output": "public/portrait/wsw.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1597917,
+        "bbox": {
+          "left": 191,
+          "top": 55,
+          "width": 833,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 58274,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5234,
+        "y": 0.5254
+      },
+      "aspectChange": 0.9962,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/yawn.png",
+      "output": "public/portrait/yawn.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1680267,
+        "bbox": {
+          "left": 189,
+          "top": 56,
+          "width": 826,
+          "height": 1215
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 61816,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5278,
+        "y": 0.5276
+      },
+      "aspectChange": 1.0005,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/yawn1.png",
+      "output": "public/portrait/yawn1.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1600350,
+        "bbox": {
+          "left": 189,
+          "top": 58,
+          "width": 826,
+          "height": 1215
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57536,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5278,
+        "y": 0.5276
+      },
+      "aspectChange": 1.0005,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/yawn2.png",
+      "output": "public/portrait/yawn2.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1590649,
+        "bbox": {
+          "left": 194,
+          "top": 55,
+          "width": 827,
+          "height": 1220
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 57004,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5272,
+        "y": 0.5254
+      },
+      "aspectChange": 1.0034,
+      "warning": null
+    },
+    {
+      "kind": "portrait",
+      "source": "asset-sources/masters/portrait/yawn4.png",
+      "output": "public/portrait/yawn4.webp",
+      "input": {
+        "width": 1199,
+        "height": 1312,
+        "bytes": 1595313,
+        "bbox": {
+          "left": 193,
+          "top": 55,
+          "width": 828,
+          "height": 1218
+        }
+      },
+      "result": {
+        "width": 640,
+        "height": 700,
+        "bytes": 56384,
+        "bbox": {
+          "left": 102,
+          "top": 30,
+          "width": 436,
+          "height": 641
+        }
+      },
+      "scale": {
+        "x": 0.5266,
+        "y": 0.5263
+      },
+      "aspectChange": 1.0006,
+      "warning": null
+    },
+    {
+      "kind": "cover",
+      "source": "asset-sources/masters/art/conference-nights.png",
+      "output": "public/art/conference-nights.webp",
+      "input": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 1687713
+      },
+      "result": {
+        "width": 1400,
+        "height": 876,
+        "bytes": 62732
+      }
+    },
+    {
+      "kind": "cover",
+      "source": "asset-sources/masters/art/dynamic-dates.png",
+      "output": "public/art/dynamic-dates.webp",
+      "input": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 2056659
+      },
+      "result": {
+        "width": 1400,
+        "height": 876,
+        "bytes": 75204
+      }
+    },
+    {
+      "kind": "decor",
+      "source": "asset-sources/masters/art/hosting-nodes.png",
+      "output": "public/art/hosting-nodes.webp",
+      "input": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 1215697
+      },
+      "result": {
+        "width": 512,
+        "height": 512,
+        "bytes": 44310
+      }
+    },
+    {
+      "kind": "decor",
+      "source": "asset-sources/masters/art/plugin-block.png",
+      "output": "public/art/plugin-block.webp",
+      "input": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 1349219
+      },
+      "result": {
+        "width": 512,
+        "height": 512,
+        "bytes": 27850
+      }
+    },
+    {
+      "kind": "decor",
+      "source": "asset-sources/masters/art/search-orbit.png",
+      "output": "public/art/search-orbit.webp",
+      "input": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 1122653
+      },
+      "result": {
+        "width": 512,
+        "height": 512,
+        "bytes": 42948
+      }
+    },
+    {
+      "kind": "decor",
+      "source": "asset-sources/masters/art/speed-bolt.png",
+      "output": "public/art/speed-bolt.webp",
+      "input": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 754001
+      },
+      "result": {
+        "width": 512,
+        "height": 512,
+        "bytes": 24348
+      }
+    }
+  ],
+  "errors": []
+}

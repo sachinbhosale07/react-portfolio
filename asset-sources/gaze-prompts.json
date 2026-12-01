@@ -1,0 +1,425 @@
+{
+  "mode": "built-in Imagegen",
+  "master": "asset-sources/masters/portrait/rest.png",
+  "notes": [
+    "Whole frames generated independently; normalize alpha bounds before runtime.",
+    "Early frames may inherit red edge fringe; later prompts requested clean alpha.",
+    "Recognizable identity is preserved, but generated frames are not guaranteed pixel-perfect registrations."
+  ],
+  "records": [
+    {
+      "state": "left",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait frame in a pixel-aligned interactive website image bank. Input image 1 is the exact master/edit target. Make ONLY this eye change: both irises look horizontally toward screen LEFT, 180 degree direction. Angles describe screen direction where east is right and north is up, never the subject's own left/right. Keep the head facing exactly straight forward. Preserve ALL other pixels as closely as possible: the recognizable Indian man's face, mouth and relaxed smile, gold round glasses and frame alignment, facial geometry, headwrap black/mint/cream stripes and hair, ears, beard, skin tone, soft lighting, position, crop, neck shape, silhouette and scale. DO NOT turn, tilt, shift, enlarge, or shrink the head. Keep the exact same 1199 by 1312 canvas and transparent padding as the master. Eyelids may change only as needed for the requested gaze. Eye changes must be visible through the glasses; clear lenses, no glare. Whole complete head frame with genuinely transparent alpha background. No other objects, no text, no grid, no collage, no added background. This frame will be rapidly swapped with the unchanged master, so landmark and silhouette stability is essential.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/left.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 105,
+          "minY": 59,
+          "maxX": 1003,
+          "maxY": 1387
+        },
+        "redEdgePixels": 2303,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "closed",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait frame in a pixel-aligned interactive website image bank. Input image 1 is the exact master/edit target. Make ONLY this eye change: both eyelids completely CLOSED in a gentle natural blink, relaxed eyelid folds visible, no irises. Angles describe screen direction where east is right and north is up, never the subject's own left/right. Keep the head facing exactly straight forward. Preserve ALL other pixels as closely as possible: the recognizable Indian man's face, mouth and relaxed smile, gold round glasses and frame alignment, facial geometry, headwrap black/mint/cream stripes and hair, ears, beard, skin tone, soft lighting, position, crop, neck shape, silhouette and scale. DO NOT turn, tilt, shift, enlarge, or shrink the head. Keep the exact same 1199 by 1312 canvas and transparent padding as the master. Eyelids may change only as needed for the requested gaze. Eye changes must be visible through the glasses; clear lenses, no glare. Whole complete head frame with genuinely transparent alpha background. No other objects, no text, no grid, no collage, no added background. This frame will be rapidly swapped with the unchanged master, so landmark and silhouette stability is essential.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/closed.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 105,
+          "minY": 60,
+          "maxX": 993,
+          "maxY": 1365
+        },
+        "redEdgePixels": 2959,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "right",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait frame in a pixel-aligned interactive website image bank. Input image 1 is the exact master/edit target. Make ONLY this eye change: both irises look horizontally toward screen RIGHT, 0 degree direction. Angles describe screen direction where east is right and north is up, never the subject's own left/right. Keep the head facing exactly straight forward. Preserve ALL other pixels as closely as possible: the recognizable Indian man's face, mouth and relaxed smile, gold round glasses and frame alignment, facial geometry, headwrap black/mint/cream stripes and hair, ears, beard, skin tone, soft lighting, position, crop, neck shape, silhouette and scale. DO NOT turn, tilt, shift, enlarge, or shrink the head. Keep the exact same 1199 by 1312 canvas and transparent padding as the master. Eyelids may change only as needed for the requested gaze. Eye changes must be visible through the glasses; clear lenses, no glare. Whole complete head frame with genuinely transparent alpha background. No other objects, no text, no grid, no collage, no added background. This frame will be rapidly swapped with the unchanged master, so landmark and silhouette stability is essential.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/right.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 108,
+          "minY": 62,
+          "maxX": 996,
+          "maxY": 1362
+        },
+        "redEdgePixels": 2760,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "downleft",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look diagonally toward screen DOWN-LEFT at 225 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, head width/height proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and transparent silhouette. Keep the face in the exact same location and crop as the input. Do not stretch the portrait into a different aspect ratio. Use same 1199×1312 canvas as input with same transparent padding. This is one complete image to swap directly with a neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges matter. Clear transparent glass lenses without glare. Whole complete floating head only with genuine transparent alpha background. No new objects, no text, no shadows on a background, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/downleft.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 103,
+          "minY": 63,
+          "maxX": 990,
+          "maxY": 1373
+        },
+        "redEdgePixels": 2538,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "upright",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look diagonally toward screen UP-RIGHT at 45 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, head width/height proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and transparent silhouette. Keep the face in the exact same location and crop as the input. Do not stretch the portrait into a different aspect ratio. Use same 1199×1312 canvas as input with same transparent padding. This is one complete image to swap directly with a neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges matter. Clear transparent glass lenses without glare. Whole complete floating head only with genuine transparent alpha background. No new objects, no text, no shadows on a background, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/upright.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 56,
+          "maxX": 1023,
+          "maxY": 1274
+        },
+        "redEdgePixels": 2280,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "up",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look straight toward the TOP of the image at 90 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, head width/height proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and transparent silhouette. Keep the face in the exact same location and crop as the input. Do not stretch the portrait into a different aspect ratio. Use same 1199×1312 canvas as input with same transparent padding. This is one complete image to swap directly with a neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges matter. Clear transparent glass lenses without glare. Whole complete floating head only with genuine transparent alpha background. No new objects, no text, no shadows on a background, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/up.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 110,
+          "minY": 62,
+          "maxX": 1001,
+          "maxY": 1379
+        },
+        "redEdgePixels": 2693,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "downright",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look diagonally toward screen DOWN-RIGHT at 315 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep the face in the exact same location and crop as the input. Do not stretch the portrait into a different aspect ratio. Same 1199×1312 canvas as input with same transparent padding. This is one complete frame swapped with a neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges matter. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove any inherited red matte or red halo around ears, hair or neck; no colored outline. Whole complete floating head only. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/downright.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 55,
+          "maxX": 1021,
+          "maxY": 1275
+        },
+        "redEdgePixels": 1651,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "down",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look straight toward the BOTTOM of the image at 270 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep the face in the exact same location and crop as the input. Do not stretch the portrait into a different aspect ratio. Same 1199×1312 canvas as input with same transparent padding. This is one complete frame swapped with a neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges matter. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove any inherited red matte or red halo around ears, hair or neck; no colored outline. Whole complete floating head only. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/down.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 56,
+          "maxX": 1008,
+          "maxY": 1263
+        },
+        "redEdgePixels": 2567,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "half",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both eyelids are HALF-CLOSED in the middle of a gentle natural blink, irises still partially visible. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep the face in the exact same location and crop as the input. Do not stretch the portrait into a different aspect ratio. Same 1199×1312 canvas as input with same transparent padding. This is one complete frame swapped with a neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges matter. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove any inherited red matte or red halo around ears, hair or neck; no colored outline. Whole complete floating head only. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/half.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 92,
+          "minY": 61,
+          "maxX": 1019,
+          "maxY": 1411
+        },
+        "redEdgePixels": 2871,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "sse",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look down and slightly right toward SOUTH-SOUTHEAST, 292.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/sse.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 191,
+          "minY": 54,
+          "maxX": 1023,
+          "maxY": 1275
+        },
+        "redEdgePixels": 2695,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "nnw",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look up and slightly left toward NORTH-NORTHWEST, 112.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/nnw.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 189,
+          "minY": 54,
+          "maxX": 1010,
+          "maxY": 1265
+        },
+        "redEdgePixels": 1836,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "ese",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look right and slightly down toward EAST-SOUTHEAST, 337.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/ese.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 53,
+          "maxX": 1020,
+          "maxY": 1273
+        },
+        "redEdgePixels": 1730,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "ene",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look right and slightly up toward EAST-NORTHEAST, 22.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/ene.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 57,
+          "maxX": 1020,
+          "maxY": 1275
+        },
+        "redEdgePixels": 1987,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "wnw",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look left and slightly up toward WEST-NORTHWEST, 157.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/wnw.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 191,
+          "minY": 56,
+          "maxX": 1019,
+          "maxY": 1274
+        },
+        "redEdgePixels": 3093,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "ssw",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look down and slightly left toward SOUTH-SOUTHWEST, 247.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/ssw.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 189,
+          "minY": 57,
+          "maxX": 1019,
+          "maxY": 1272
+        },
+        "redEdgePixels": 3272,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "wsw",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look left and slightly down toward WEST-SOUTHWEST, 202.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/wsw.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 191,
+          "minY": 54,
+          "maxX": 1023,
+          "maxY": 1275
+        },
+        "redEdgePixels": 1669,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "nne",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look up and slightly right toward NORTH-NORTHEAST, 67.5 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/nne.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 190,
+          "minY": 53,
+          "maxX": 1013,
+          "maxY": 1264
+        },
+        "redEdgePixels": 1693,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "upleft",
+      "prompt": "Use case: identity-preserve. Asset type: whole portrait animation frame. Input image 1 is the exact master/edit target. Change ONLY the eyes so both irises look diagonally toward screen UP-LEFT at 135 degrees. Angles are screen directions, not subject-relative. IMPORTANT: head stays straight forward, zero turn, zero tilt. Preserve identical head anatomy, proportions, recognizable Indian man's identity, gold round glasses position and shape, neutral smiling mouth, beard, ears, striped black/mint/cream headwrap and hair, neck, lighting, texture and silhouette. Keep face in the exact same location and crop as input. Do not stretch the portrait into another aspect ratio. Same 1199×1312 canvas and transparent padding as input. Whole complete frame to swap with the neutral portrait, so stable glasses, eyebrows, nose, mouth and outer edges are essential. Clear glass lenses without glare. Genuinely transparent alpha background and clean natural alpha edges: remove inherited red matte/halo around ears, hair or neck; no colored outline. No new objects, no text, no background shadow, no grid.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/upleft.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 54,
+          "maxX": 1025,
+          "maxY": 1276
+        },
+        "redEdgePixels": 1928,
+        "alphaVerified": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "generator": "built-in Imagegen",
+  "generatedOn": "2026-12-01",
+  "assets": [
+    {
+      "name": "plugin-block",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: premium decorative 3D sculpture for Sachin Bhosale's black portfolio About section. High-end physically based studio render, sculptural smooth graphite and polished silver/chrome surfaces (#D7E2EA), restrained purple/magenta accents, crisp soft reflections, dimensional curved bevels. One centered isolated object with generous 15% padding; square composition. Rich polished materials against genuinely transparent alpha background. No text, letters, numbers, logo, floor, pedestal, scene, backdrop or watermark. Lighting: broad soft studio key and delicate purple rim, clear silhouette that reads on black #0C0C0C. Not flat vector or outline icon. Subject: three interlocking rounded graphite and silver plugin/building blocks, an inset glowing purple core where they connect, elegant modular arrangement floating at a slight three-quarter angle.",
+      "source": "Generated with built-in Imagegen",
+      "destination": "asset-sources/masters/art/plugin-block.png",
+      "copyExit": 0,
+      "inspection": "Visually inspected; composition, palette, materials, silhouette and absence of fake text passed."
+    },
+    {
+      "name": "search-orbit",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: premium decorative 3D sculpture for Sachin Bhosale's black portfolio About section. High-end physically based studio render, sculptural smooth graphite and polished silver/chrome surfaces (#D7E2EA), restrained purple/magenta accents, crisp soft reflections, dimensional curved bevels. One centered isolated object with generous 15% padding; square composition. Rich polished materials against genuinely transparent alpha background. No text, letters, numbers, logo, floor, pedestal, scene, backdrop or watermark. Lighting: broad soft studio key and delicate purple rim, clear silhouette that reads on black #0C0C0C. Not flat vector or outline icon. Subject: one substantial polished metallic magnifying glass with luminous purple optical glass, a single slim orbital silver ring crossing behind it, intriguing three-quarter sculptural angle.",
+      "source": "Generated with built-in Imagegen",
+      "destination": "asset-sources/masters/art/search-orbit.png",
+      "copyExit": 0,
+      "inspection": "Visually inspected; composition, palette, materials, silhouette and absence of fake text passed."
+    },
+    {
+      "name": "speed-bolt",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: premium decorative 3D sculpture for Sachin Bhosale's black portfolio About section. High-end physically based studio render, sculptural smooth graphite and polished silver/chrome surfaces (#D7E2EA), restrained purple/magenta accents, crisp soft reflections, dimensional curved bevels. One centered isolated object with generous 15% padding; square composition. Rich polished materials against genuinely transparent alpha background. No text, letters, numbers, logo, floor, pedestal, scene, backdrop or watermark. Lighting: broad soft studio key and delicate purple rim, clear silhouette that reads on black #0C0C0C. Not flat vector or outline icon. Subject: one chunky beautifully bevelled chrome lightning bolt with a thin restrained purple edge reflection, dynamic diagonal posture. Confident large simple silhouette.",
+      "source": "Generated with built-in Imagegen",
+      "destination": "asset-sources/masters/art/speed-bolt.png",
+      "copyExit": 0,
+      "inspection": "Visually inspected; composition, palette, materials, silhouette and absence of fake text passed."
+    },
+    {
+      "name": "hosting-nodes",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: premium decorative 3D sculpture for Sachin Bhosale's black portfolio About section. High-end physically based studio render, sculptural smooth graphite and polished silver/chrome surfaces (#D7E2EA), restrained purple/magenta accents, crisp soft reflections, dimensional curved bevels. One centered isolated object with generous 15% padding; square composition. Rich polished materials against genuinely transparent alpha background. No text, letters, numbers, logo, floor, pedestal, scene, backdrop or watermark. Lighting: broad soft studio key and delicate purple rim, clear silhouette that reads on black #0C0C0C. Not flat vector or outline icon. Subject: a cohesive connected server/network sculpture with three short elegant rounded metallic server towers linked by curved silver tubes and a few purple glass nodes, balanced compact triangular composition in three-quarter view.",
+      "source": "Generated with built-in Imagegen",
+      "destination": "asset-sources/masters/art/hosting-nodes.png",
+      "copyExit": 0,
+      "inspection": "Visually inspected; composition, palette, materials, silhouette and absence of fake text passed."
+    },
+    {
+      "name": "dynamic-dates",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Asset type: wide 16:10 illustrative project cover for a polished developer portfolio. Premium physically based 3D render with graphite and polished silver (#D7E2EA), small restrained purple/magenta accents, dark #0C0C0C background, sophisticated soft studio lighting and strong clear composition. Abstract illustration only, not a screenshot. No text, letters, numerals, logos, fake legible interface, watermark or people. Fill the frame with a carefully composed sculptural miniature and generous breathing room. Subject: an elegant freestanding sculptural desktop calendar with two chrome binding rings, thick graphite rounded page block, an orderly grid of blank date-like raised squares, one rich purple glass tile and two small subtly floating page accents. Hero object occupies center-right, indirect purple light pools underneath, cinematic close-up. This illustrates a lightweight dynamic calendar/date WordPress plugin.",
+      "source": "Generated with built-in Imagegen",
+      "destination": "asset-sources/masters/art/dynamic-dates.png",
+      "copyExit": 0,
+      "inspection": "Visually inspected; composition, palette, materials, silhouette and absence of fake text passed."
+    },
+    {
+      "name": "conference-nights",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Asset type: wide 16:10 illustrative project cover for a polished developer portfolio. Premium physically based 3D render with graphite and polished silver (#D7E2EA), small restrained purple/magenta accents, dark #0C0C0C background, sophisticated soft studio lighting and strong clear composition. Abstract illustration only, not a screenshot. No text, letters, numerals, logos, fake legible interface, watermark or people. Fill the frame with a carefully composed sculptural miniature and generous breathing room. Subject: a miniature nighttime conference/event venue, a beautifully rounded graphite stage and central silver arch, glowing purple and magenta vertical stage light bars, rows of small abstract seat forms, a small sculptural blank calendar motif positioned at one side. Cinematic isometric view, quiet black void background, stylish focused lighting. This illustrates a conference side-events discovery app.",
+      "source": "Generated with built-in Imagegen",
+      "destination": "asset-sources/masters/art/conference-nights.png",
+      "copyExit": 0,
+      "inspection": "Visually inspected; composition, palette, materials, silhouette and absence of fake text passed."
+    }
+  ]
+}

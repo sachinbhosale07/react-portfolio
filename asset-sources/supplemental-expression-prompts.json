@@ -1,0 +1,147 @@
+{
+  "mode": "built-in Imagegen",
+  "master": "asset-sources/masters/portrait/rest.png",
+  "notes": [
+    "Whole-face expression frames. Original generated PNGs are untouched; parent performs registration and WebP preparation."
+  ],
+  "records": [
+    {
+      "state": "gumpop",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait expression frame in an interactive website image bank. Input image 1 is the exact master/edit target. Requested expression: A small pink chewing-gum bubble has just popped: a thin soft deflated gum film is stuck playfully around the lips and a little on the lower cheeks. Eyes look forward with a dry amused expression. No saliva, no bodily fluids, no large solid bubble, no floating fragments or props outside the head silhouette. Preserve ALL invariant details: recognizable Indian man's identity, head anatomy/proportions, identical gold round glasses and alignment, beard, ears, black/mint/cream striped headwrap and hair, neck base, straight frontal camera, crop, head size, lighting, skin texture, silhouette and transparent padding. Do not turn, tilt, shift, enlarge or shrink the head. Same 1199×1312 canvas as input; whole floating head without shoulders. This frame will crossfade with the unchanged master, so maintain stable face landmarks and outer edges. Genuinely transparent alpha background, clean natural alpha edges, no inherited red matte or colored halo around ears, hair or neck. No text, no watermark, no collage, no grid, no extra faces, no background.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/gumpop.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 190,
+          "minY": 55,
+          "maxX": 1020,
+          "maxY": 1271
+        },
+        "redEdgePixels": 2036,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "hearts",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait expression frame in an interactive website image bank. Input image 1 is the exact master/edit target. Requested expression: Both pupils/irises become small clear violet-magenta heart shapes, expressing friendly delight, while preserving the normal eye whites, eyelids and glasses. A slightly delighted warm smile. The hearts are inside the eyes only, no floating heart props. Preserve ALL invariant details: recognizable Indian man's identity, head anatomy/proportions, identical gold round glasses and alignment, beard, ears, black/mint/cream striped headwrap and hair, neck base, straight frontal camera, crop, head size, lighting, skin texture, silhouette and transparent padding. Do not turn, tilt, shift, enlarge or shrink the head. Same 1199×1312 canvas as input; whole floating head without shoulders. This frame will crossfade with the unchanged master, so maintain stable face landmarks and outer edges. Genuinely transparent alpha background, clean natural alpha edges, no inherited red matte or colored halo around ears, hair or neck. No text, no watermark, no collage, no grid, no extra faces, no background.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/hearts.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 188,
+          "minY": 53,
+          "maxX": 1017,
+          "maxY": 1272
+        },
+        "redEdgePixels": 1943,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "stars",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait expression frame in an interactive website image bank. Input image 1 is the exact master/edit target. Requested expression: Both pupils/irises become small bright stylized star shapes, expressing friendly wonder, while preserving normal eye whites, eyelids and glasses. An impressed gentle smile. Stars are inside the eyes only, no floating stars or props. Preserve ALL invariant details: recognizable Indian man's identity, head anatomy/proportions, identical gold round glasses and alignment, beard, ears, black/mint/cream striped headwrap and hair, neck base, straight frontal camera, crop, head size, lighting, skin texture, silhouette and transparent padding. Do not turn, tilt, shift, enlarge or shrink the head. Same 1199×1312 canvas as input; whole floating head without shoulders. This frame will crossfade with the unchanged master, so maintain stable face landmarks and outer edges. Genuinely transparent alpha background, clean natural alpha edges, no inherited red matte or colored halo around ears, hair or neck. No text, no watermark, no collage, no grid, no extra faces, no background.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/stars.png",
+      "status": "generated",
+      "qa": {
+        "width": 1108,
+        "height": 1420,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 96,
+          "minY": 58,
+          "maxX": 1010,
+          "maxY": 1397
+        },
+        "redEdgePixels": 1853,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "snore",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait expression frame in an interactive website image bank. Input image 1 is the exact master/edit target. Requested expression: Eyes gently closed, relaxed sleepy expression, mouth slightly open in a small soft round shape as if peacefully snoring. No drool, no letters or Z symbols, no props. Keep the head fully upright and frontal. Preserve ALL invariant details: recognizable Indian man's identity, head anatomy/proportions, identical gold round glasses and alignment, beard, ears, black/mint/cream striped headwrap and hair, neck base, straight frontal camera, crop, head size, lighting, skin texture, silhouette and transparent padding. Do not turn, tilt, shift, enlarge or shrink the head. Same 1199×1312 canvas as input; whole floating head without shoulders. This frame will crossfade with the unchanged master, so maintain stable face landmarks and outer edges. Genuinely transparent alpha background, clean natural alpha edges, no inherited red matte or colored halo around ears, hair or neck. No text, no watermark, no collage, no grid, no extra faces, no background.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/snore.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 191,
+          "minY": 56,
+          "maxX": 1023,
+          "maxY": 1277
+        },
+        "redEdgePixels": 1754,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "shy",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait expression frame in an interactive website image bank. Input image 1 is the exact master/edit target. Requested expression: A small bashful smile with a very subtle warm blush and a modest gentle gaze. Keep both eyes fully visible, face frontal, no head tilt, no turning, no exaggerated baby-like features. Preserve ALL invariant details: recognizable Indian man's identity, head anatomy/proportions, identical gold round glasses and alignment, beard, ears, black/mint/cream striped headwrap and hair, neck base, straight frontal camera, crop, head size, lighting, skin texture, silhouette and transparent padding. Do not turn, tilt, shift, enlarge or shrink the head. Same 1199×1312 canvas as input; whole floating head without shoulders. This frame will crossfade with the unchanged master, so maintain stable face landmarks and outer edges. Genuinely transparent alpha background, clean natural alpha edges, no inherited red matte or colored halo around ears, hair or neck. No text, no watermark, no collage, no grid, no extra faces, no background.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/shy.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 193,
+          "minY": 53,
+          "maxX": 1023,
+          "maxY": 1269
+        },
+        "redEdgePixels": 2115,
+        "alphaVerified": true
+      }
+    },
+    {
+      "state": "sick",
+      "prompt": "Use case: identity-preserve. Asset type: one WHOLE portrait expression frame in an interactive website image bank. Input image 1 is the exact master/edit target. Requested expression: A mild dizzy/queasy expression: slightly uneasy squinting eyes and small gently pursed mouth, only a very subtle desaturated or greenish undertone to the facial skin. Tasteful and playful, no vomit or bodily fluids, no external symbols, preserve natural recognizable Indian skin tone and identity. Preserve ALL invariant details: recognizable Indian man's identity, head anatomy/proportions, identical gold round glasses and alignment, beard, ears, black/mint/cream striped headwrap and hair, neck base, straight frontal camera, crop, head size, lighting, skin texture, silhouette and transparent padding. Do not turn, tilt, shift, enlarge or shrink the head. Same 1199×1312 canvas as input; whole floating head without shoulders. This frame will crossfade with the unchanged master, so maintain stable face landmarks and outer edges. Genuinely transparent alpha background, clean natural alpha edges, no inherited red matte or colored halo around ears, hair or neck. No text, no watermark, no collage, no grid, no extra faces, no background.",
+      "source": "Generated with built-in Imagegen",
+      "path": "asset-sources/masters/portrait/sick.png",
+      "status": "generated",
+      "qa": {
+        "width": 1199,
+        "height": 1312,
+        "colorType": 6,
+        "bitDepth": 8,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bounds": {
+          "minX": 192,
+          "minY": 55,
+          "maxX": 1020,
+          "maxY": 1273
+        },
+        "redEdgePixels": 2633,
+        "alphaVerified": true
+      }
+    }
+  ]
+}

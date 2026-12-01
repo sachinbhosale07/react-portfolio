@@ -2,6 +2,12 @@
 
 # dependencies
 /node_modules
+
+# Generated full-resolution masters are retained locally; deploy optimized media.
+/public/portrait/*.png
+/public/art/*.png
+/asset-sources/*contact-sheet*
+/asset-sources/masters/
 /.pnp
 .pnp.js
 
