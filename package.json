@@ -18,7 +18,11 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "prepare:assets": "node scripts/prepare-assets.cjs",
+    "resume:pdf": "node resume/build-pdf.js",
+    "check:assets": "node scripts/check-assets.cjs",
+    "build:brand": "node scripts/build-brand-assets.cjs"
   },
   "eslintConfig": {
     "extends": [
@@ -40,7 +44,9 @@
   },
   "devDependencies": {
     "autoprefixer": "^10.4.13",
+    "playwright": "^1.65.1",
     "postcss": "^8.4.21",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.2.6"
   }
 }
