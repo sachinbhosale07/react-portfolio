@@ -3,7 +3,12 @@
 Personal portfolio built with React and Tailwind CSS, with a custom interactive
 WebGL portrait and a layout adapted from the supplied Living Portrait reference.
 
-Live site: https://sachinbhosale07.github.io/react-portfolio
+Live site: https://sachinbhosale07.github.io/
+
+The primary source repository is now
+[sachinbhosale07.github.io](https://github.com/sachinbhosale07/sachinbhosale07.github.io).
+Make future portfolio changes there. This repository retains the original history
+and keeps the previous `/react-portfolio/` address forwarding to the new site.
 
 ## Development
 
@@ -18,7 +23,9 @@ npm run build   # production build in ./build
 ## Deployment
 
 Every push to `main` builds the app and deploys it to GitHub Pages via
-`.github/workflows/deploy.yml`. In the repository settings, set
+`.github/workflows/deploy.yml`. The workflow replaces the entry page with a
+redirect after building; shared files such as the resume stay available.
+The redirect preserves query strings and section anchors. In the repository settings, set
 **Pages → Build and deployment → Source** to **GitHub Actions**.
 
 Pull requests and `redesign/**` branches run asset validation, behavior tests,

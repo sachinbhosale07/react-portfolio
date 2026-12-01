@@ -736,7 +736,7 @@ export default function Portfolio() {
       "@type": "Person",
       name: profile.name,
       jobTitle: profile.title,
-      url: "https://sachinbhosale07.github.io/react-portfolio/",
+      url: "https://sachinbhosale07.github.io/",
       sameAs: [profile.github, profile.linkedin],
       worksFor: {
         "@type": "Organization",
